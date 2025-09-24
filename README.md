@@ -10,6 +10,7 @@ A curated list of awesome examples and resources for DSPy.
 - [Integrations](#integrations)
 - [Longform QA](#longform-qa)
 - [Math](#math)
+- [Newsletter](#newsletter)
 - [NLI](#nli)
 - [QA](#qa)
 - [Quiz](#quiz)
@@ -54,6 +55,10 @@ A curated list of awesome examples and resources for DSPy.
 
 - [CoT.ipynb](https://github.com/stanfordnlp/dspy/blob/main/examples/math/gsm8k/CoT.ipynb): Chain of Thought (CoT) in math problems.
 - [turbo_8_8_10_gsm8k_200_300.json](https://github.com/stanfordnlp/dspy/blob/main/examples/math/gsm8k/turbo_8_8_10_gsm8k_200_300.json): GSM8K dataset for Turbo model.
+
+## Newsletter
+
+- [DSPyWeekly](https://dspyweekly.com): Weekly Dose of all things DSPy - Articles, Videos, Tweets, Jobs.
 
 ## NLI
 
